@@ -1,6 +1,6 @@
 //Panagram is sentence which has all 26 alphabets in the sentence even if its repeated.
 import java.util.*;
-public class Pangram {
+public class Panagram {
     public static boolean isPangram(String inputStr){
         HashSet<Character> set = new HashSet<>();
 
